@@ -6,10 +6,10 @@
     <meta http-equiv="X-UA-Compatible" content="chrome=1">
     <meta name="viewport" content="width=device-width,maximum-scale=2">
     <meta name="description" content="{{ site.title | default: site.github.repository_name }} : {{ site.description | default: site.github.project_tagline }}">
-    <script src="{{ '/assets/js/jquery-1.12.4.min.js' }}"></script>
-    <script src="{{ '/assets/js/anchor.min.js' }}"></script>
-    <script src="{{ '/assets/js/anchor.js' }}"></script>
-    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="{% link assets/js/jquery-1.12.4.min.js %}"></script>
+    <script src="{% link assets/js/anchor.min.js %}"></script>
+    <script src="{% link assets/js/default.js %}"></script>
+    <link rel="shortcut icon" href="{% link favicon.ico %}">
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision  }}">
 
     <title>{{ page.title | default: site.github.repository_name }}</title>
@@ -26,9 +26,9 @@
           <div class="nav-mozilla">
             <span class="toggle" role="button" aria-controls="nav-mozilla-menu" aria-expanded="false" tabindex="0">Menu</span>
             <ul class="nav-mozilla-menu" id="nav-mozilla-menu">
-              <li class="nav-global-home"><a href="{{ '/' }}">home</a></li>
-              <li class="nav-global-fundamentals"><a href="{{ '/fundamentals/' }}">security fundamentals</a></li>
-              <li class="nav-global-guidelines"><a href="{{ '/guidelines/' }}">security guidelines</a></li>
+              <li class="nav-global-home"><a href="{% link index.md %}">home</a></li>
+              <li class="nav-global-fundamentals"><a href="{% link fundamentals/index.md %}">security fundamentals</a></li>
+              <li class="nav-global-guidelines"><a href="{% link guidelines/index.md %}">security guidelines</a></li>
               <li class="nav-global-participate"><a href="{{ site.github.repository_url }}/blob/master/docs/{{ page.path }}">Improve this document</a></li>
               <li class="nav-global-firefox"><a href="https://www.mozilla.org/firefox/products/" rel="external">Discover Firefox</a></li>
             </ul>
