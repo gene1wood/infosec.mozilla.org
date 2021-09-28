@@ -9,6 +9,8 @@
     <script src="{% link assets/js/jquery-1.12.4.min.js %}"></script>
     <script src="{% link assets/js/anchor.min.js %}"></script>
     <script src="{% link assets/js/default.js %}"></script>
+    {% for script in page.include_scripts %}<script src="/assets/js/{{ script }}"></script>
+    {% endfor %}
     <link rel="shortcut icon" href="{% link favicon.ico %}">
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision  }}">
 
