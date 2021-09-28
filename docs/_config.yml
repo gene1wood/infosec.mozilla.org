@@ -1,5 +1,4 @@
 # See https://jekyllrb.com/docs/configuration/
 theme: jekyll-theme-slate
-baseurl: /
 sass:
     sass_dir: _sass
